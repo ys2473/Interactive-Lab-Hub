@@ -48,3 +48,6 @@ except KeyboardInterrupt:
 finally:
     cap.release()
     cv2.destroyAllWindows()
+finally:
+    cap.release()
+    cv2.destroyAllWindows()
