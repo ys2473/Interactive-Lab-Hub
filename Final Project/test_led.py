@@ -7,7 +7,7 @@ i2c = board.I2C()
 pca = PCA9685(i2c, address=0x40)
 pca.frequency = 1000
 
-led = pca.channels[15]
+led = pca.channels[10]
 
 try:
     while True:
