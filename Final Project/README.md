@@ -318,7 +318,6 @@ The following files contain the main software implementations developed througho
 | File | Description |
 | --- | --- |
 | [main1.py](main1.py) | Final master Pi program using HSV detection, MQTT communication, and independent LED control. |
-| [bedroom.py](bedroom.py) | Secondary Pi program for room detection and MQTT publishing. |
 | [main_LED.py](main_LED.py) | Earlier YOLO-based implementation for presence detection. |
 | [main_LED_gold_pose_v2.py](main_LED_gold_pose_v2.py) | Experimental implementation of gold-colored figurine posture recognition. |
 | [dashboard.py](dashboard.py) | Flask server for monitoring room states and LED brightness. |
@@ -435,8 +434,16 @@ The physical components include:
 - Miniature bed
 - Camera enclosures
 
-The fabrication files will be archived alongside the software implementation to support future reproduction and modification of the prototype.
+The fabrication files are archived alongside the software implementation to support future reproduction and modification of the prototype.
 
+The following STL files contain the main physical components developed for the final prototype.
+
+| File | Description |
+| --- | --- |
+| [Living_Pagoda.stl](Living_Pagoda.stl) | Final two-story pagoda enclosure used as the ambient lighting display. |
+| [camera case.stl](camera%20case.stl) | Camera enclosure designed to integrate and position the USB camera within the physical prototype. |
+
+We used Bambu Studio to prepare these models for 3D printing. The pagoda was printed with translucent window panels to diffuse the LED light, while the camera enclosure helped maintain a consistent camera position during detection.
 ### 4.8 Reproduction Notes
 
 The current prototype relies on color-based detection. For reliable operation, the cameras should face the miniature rooms directly, with minimal background interference and consistent environmental lighting.
@@ -482,7 +489,8 @@ Participants were then invited to interact with the prototype themselves by:
 
 We observed the system's responsiveness, detection stability, and ability to represent different room states independently.
 
-这里放一个用户玩的图片
+<img width="365" height="532" alt="Screenshot 2026-12-14 at 5 19 12 PM" src="https://github.com/user-attachments/assets/7c0e58d7-5d42-4652-b9b3-223247273f8a" />
+<img width="1145" height="645" alt="Screenshot 2026-12-14 at 5 20 40 PM" src="https://github.com/user-attachments/assets/a101e5f4-215b-40ba-9514-498db73d83c8" />
 
 ### 5.4 User Feedback and Observations
 
@@ -517,4 +525,5 @@ The testing process helped us understand that a successful ambient interaction d
 
 We recorded videos to document the functionality and interaction process of Living Pagoda.
 
-这里放视频
+[Watch the Living Pagoda video demonstration](https://drive.google.com/file/d/1HvnHDBjKJPX7zxBTOkHqfFDIzA7VEr51/view?usp=sharing)
+
