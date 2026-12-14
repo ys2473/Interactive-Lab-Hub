@@ -51,12 +51,11 @@ Our initial plan considered PIR motion sensors and addressable RGB LEDs. During 
 | USB Webcam | 2 | Detect presence and posture |
 | SparkFun Pi Servo pHAT (PCA9685) | 1 | Control LED brightness |
 | Red LED | 1 | Represent Room A |
-| Green LED | 1 | Represent Room B |
+| White LED | 1 | Represent Room B |
 | Jumper Wires | As needed | Hardware connections |
 | Power Supply | 2 | Power the Raspberry Pis |
 | PLA Filament | As needed | Physical prototype fabrication |
-| 3D-Printed Room Models | 2 rooms | Simulate different household spaces |
-| 3D-Printed Figurines | — | Simulate human presence and posture |
+| 3D-Printed Models | - | Simulate different household spaces |
 
 ### 1.5 Fall-back Plan
 
@@ -88,6 +87,7 @@ Both rooms contain 3D-printed gold-colored figurines that represent household me
 
 The pagoda-shaped lamp serves as a separate visual interface. Each floor corresponds to one of the two rooms, allowing users to understand room activity without directly observing the rooms.
 
+In a real-world scenario, if we have additional rooms, we simply need to add more layers of pagoda-shaped ambient lamp with the corresponding number of Raspberry Pis and cameras and connect them to the pagoda located in the living room.
 
 
 ### 2.2 User Interaction
