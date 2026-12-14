@@ -430,8 +430,7 @@ The physical components include:
 - Translucent white window panels
 - Miniature room enclosure
 - Gold-colored figurines
-- Miniature table
-- Miniature bed
+- Miniature table and bed
 - Camera enclosures
 
 The fabrication files are archived alongside the software implementation to support future reproduction and modification of the prototype.
@@ -442,6 +441,7 @@ The following STL files contain the main physical components developed for the f
 | --- | --- |
 | [Living_Pagoda.stl](Living_Pagoda.stl) | Final two-story pagoda enclosure used as the ambient lighting display. |
 | [camera case.stl](camera%20case.stl) | Camera enclosure designed to integrate and position the USB camera within the physical prototype. |
+| [Bed_and_Desk.stl](Bed_and_Desk.stl) | Combined STL file for the miniature bed and desk used to represent the bedroom and activity areas in the tabletop environment. |
 
 We used Bambu Studio to prepare these models for 3D printing. The pagoda was printed with translucent window panels to diffuse the LED light, while the camera enclosure helped maintain a consistent camera position during detection.
 ### 4.8 Reproduction Notes
