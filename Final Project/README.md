@@ -156,6 +156,7 @@ The colors of the miniature environment were intentionally selected to support c
 - Separate rooms help reduce interference between the two cameras.
 
 We also designed and printed camera enclosures to integrate the sensing devices into the physical prototype.
+<img width="513" height="319" alt="Screenshot 2026-12-14 at 7 52 34 PM" src="https://github.com/user-attachments/assets/9a4135b6-ccd6-45ac-a45e-d60067a5b7bd" />
 
 <img width="368" height="549" alt="Screenshot 2026-12-14 at 5 18 25 PM" src="https://github.com/user-attachments/assets/cafdc553-a811-4812-b176-01d6f554d750" />
 
