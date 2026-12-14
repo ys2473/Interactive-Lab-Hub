@@ -490,7 +490,7 @@ Participants were then invited to interact with the prototype themselves by:
 We observed the system's responsiveness, detection stability, and ability to represent different room states independently.
 
 <img width="365" height="532" alt="Screenshot 2026-12-14 at 5 19 12 PM" src="https://github.com/user-attachments/assets/7c0e58d7-5d42-4652-b9b3-223247273f8a" />
-<img width="1145" height="645" alt="Screenshot 2026-12-14 at 5 20 40 PM" src="https://github.com/user-attachments/assets/a101e5f4-215b-40ba-9514-498db73d83c8" />
+<img width="500" height="300" alt="Screenshot 2026-12-14 at 5 20 40 PM" src="https://github.com/user-attachments/assets/a101e5f4-215b-40ba-9514-498db73d83c8" />
 
 ### 5.4 User Feedback and Observations
 
