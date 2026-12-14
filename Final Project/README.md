@@ -274,7 +274,7 @@ Both USB cameras are connected directly to their respective Raspberry Pis. The S
 | Camera B | Secondary Pi USB | Bedroom detection |
 | PCA9685 | Master Pi I2C (0x40) | PWM lighting control |
 | Red LED | PCA9685 Channel 15 | Living room lighting |
-| Green LED | PCA9685 Channel 10 | Bedroom lighting |
+| White LED | PCA9685 Channel 10 | Bedroom lighting |
 
 <img width="400" alt="IMG_0721" src="https://github.com/user-attachments/assets/f20b4bcc-999b-4b7f-83c2-80d444ad464d" />
 
